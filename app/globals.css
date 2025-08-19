@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { 
+--soft-green: #d3e4cd;
+--cream: #fff9f0; 
+--dark-green: #a8c49a; 
+--text-primary: #2d3748; 
+--text-secondary: #4a5568; 
+}
+
+@layer base {
+  body {
+    background-color: var(--cream);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-playfair);
+    font-weight: 600;
+  }
+
+  .font-playfair {
+    font-family: var(--font-playfair);
+  }
+
+  .font-poppins {
+    font-family: var(--font-poppins);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-soft-green hover:bg-dark-green text-gray-800 font-medium py-3 px-6 rounded-lg transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-soft-green text-gray-800 hover:bg-soft-green font-medium py-3 px-6 rounded-lg transition-all duration-300;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-6;
+  }
+
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+}
+
+.bg-soft-green {
+  background-color: var(--soft-green);
+}
+
+.bg-cream {
+  background-color: var(--cream);
+}
+
+.bg-dark-green {
+  background-color: var(--dark-green);
+}
+
+.text-soft-green {
+  color: var(--soft-green);
+}
+
+.border-soft-green {
+  border-color: var(--soft-green);
+}
+
+.hover\:bg-soft-green:hover {
+  background-color: var(--soft-green);
+}
+
+.hover\:bg-dark-green:hover {
+  background-color: var(--dark-green);
+}
